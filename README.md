@@ -7,7 +7,7 @@
 **Xếp cửa sổ vào đúng chỗ bằng một phím tắt, hoặc ngay từ nút phóng to.**<br>
 **Viết bằng Rust: siêu nhẹ, siêu nhanh.** Miễn phí, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-0.1.0-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-0.1.1-1E88E5)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-CE412B?logo=rust)
 [![License: Freeware](https://img.shields.io/badge/License-Freeware-2E7D32)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
@@ -25,7 +25,7 @@ UniZone viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không k�
 
 | | |
 |---|---|
-| **Siêu nhẹ** | Bản Windows là một file **0,2 MB**, tải về chỉ khoảng 0,1 MB |
+| **Siêu nhẹ** | Bản Windows là một file **0,15 MB**, tải về chỉ khoảng 0,1 MB |
 | **Siêu nhanh** | Nhấn phím tắt, cửa sổ vào chỗ sau khoảng **0,01 giây** |
 | **Ít tốn máy** | Chạy ngầm chỉ giữ riêng khoảng **1,4 MB** RAM, gần như không dùng CPU khi bạn không chạm chuột |
 
@@ -119,6 +119,12 @@ Phím đã đặt cho UniZone thì ứng dụng khác không nhận được. Đ
 
 ## Có gì mới
 
+**0.1.1** (01/01/2027)
+
+- Bản Windows nhẹ hơn 26%: từ 200 KB còn 147 KB
+- Windows: khung xem trước khi kéo vùng vẽ nhanh hơn khoảng 2 lần
+- Bản macOS nhẹ hơn một chút
+
 **0.1.0** (01/01/2027)
 
 - Bản đầu tiên cho Windows, và bản thử nghiệm cho macOS
@@ -129,7 +135,7 @@ UniZone là phần mềm miễn phí (freeware), dùng được cho cá nhân v�
 
 ## English
 
-UniZone is a free, ultra-light and ultra-fast window manager written in **Rust** (the Windows app is a single 0.2 MB file) for Windows 10/11, with a beta version for macOS. Press `Alt+1` to `Alt+6` (macOS: `Ctrl+Option+1` to `6`) to put the active window into a zone, or point at its Maximize button (macOS: the green button) and pick a zone from the small panel. Draw your own zones for every monitor in the settings window. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow UniZone under **Accessibility**. No installation needed, no network access. Free for personal and commercial use, see [LICENSE](LICENSE).
+UniZone is a free, ultra-light and ultra-fast window manager written in **Rust** (the Windows app is a single 0.15 MB file) for Windows 10/11, with a beta version for macOS. Press `Alt+1` to `Alt+6` (macOS: `Ctrl+Option+1` to `6`) to put the active window into a zone, or point at its Maximize button (macOS: the green button) and pick a zone from the small panel. Draw your own zones for every monitor in the settings window. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow UniZone under **Accessibility**. No installation needed, no network access. Free for personal and commercial use, see [LICENSE](LICENSE).
 
 ---
 

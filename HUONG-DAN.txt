@@ -1,4 +1,4 @@
-UNIZONE 0.1.0 - Xếp cửa sổ vào đúng chỗ bằng phím tắt hoặc chuột
+UNIZONE 0.1.1 - Xếp cửa sổ vào đúng chỗ bằng phím tắt hoặc chuột
 
 Ứng dụng có giao diện tiếng Anh. Chữ trong ngoặc kép dưới đây là chữ trên nút.
 
