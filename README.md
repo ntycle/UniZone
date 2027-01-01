@@ -36,7 +36,7 @@ UniZone viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không k�
 | Hệ điều hành | File tải | Dung lượng |
 |---|---|---|
 | **Windows** 10, 11 (64-bit) | [**UniZone.zip**](https://github.com/ntycle/UniZone/releases/latest/download/UniZone.zip) | 0,1 MB |
-| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | Sắp có | |
+| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniZone-macOS.dmg**](https://github.com/ntycle/UniZone/releases/latest/download/UniZone-macOS.dmg) | 0,6 MB |
 
 Bản macOS đang thử nghiệm. Gặp lỗi, bạn báo giúp tại [Issues](https://github.com/ntycle/UniZone/issues).
 
