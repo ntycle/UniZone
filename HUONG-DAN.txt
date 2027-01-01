@@ -1,0 +1,46 @@
+UNIZONE 0.1.0 - Xếp cửa sổ vào đúng chỗ bằng phím tắt hoặc chuột
+
+Ứng dụng có giao diện tiếng Anh. Chữ trong ngoặc kép dưới đây là chữ trên nút.
+
+BẮT ĐẦU
+1. Giải nén, mở UniZone.exe. Cửa sổ cài đặt hiện ra.
+2. Bấm vào một cửa sổ bất kỳ rồi nhấn Alt+1 tới Alt+6 để xếp cửa sổ đó.
+3. Đóng cửa sổ cài đặt: UniZone vẫn chạy ở khay hệ thống, cạnh đồng hồ.
+
+PHÍM TẮT CÓ SẴN
+Alt+1  Nửa trái            Alt+4  Góc dưới bên phải
+Alt+2  Nửa phải            Alt+5  Góc trên bên trái
+Alt+3  Góc trên bên phải   Alt+6  Góc dưới bên trái
+
+CHỌN BẰNG CHUỘT
+Đưa chuột vào nút phóng to của cửa sổ, một bảng nhỏ hiện ra ngay. Rê vào một ô để
+xem trước vị trí trên màn hình, bấm để xếp. Đưa chuột ra ngoài thì bảng tự đóng.
+Bấm nút phóng to vẫn phóng to như thường.
+
+TỰ CHIA VÙNG
+1. Mở cài đặt: nhấp biểu tượng ở khay, hoặc mở lại UniZone.exe.
+2. Chọn màn hình ở hàng trên cùng.
+3. Kéo một vùng để dời, kéo mép để đổi cỡ. Một khung mờ hiện đúng vị trí thật.
+   Mép tự bắt vào vùng bên cạnh, 1/4, 1/3 và 1/2 màn hình. Giữ Shift để chỉnh từng chút.
+   Phím mũi tên để dời, Shift + mũi tên để đổi cỡ, Delete để xoá.
+4. Nút + thêm vùng, nút thùng rác xoá vùng. Đặt tên ở "Name", phím tắt ở "Shortcut".
+5. Bấm "Save" để lưu các vùng.
+
+CÀI ĐẶT (có tác dụng ngay, không cần bấm Save)
+"Zone area"           "Without taskbar": chừa thanh tác vụ. "Full screen": dùng cả màn hình.
+"Maximize panel"      Cỡ của bảng hiện ở nút phóng to, hoặc "Off" để tắt.
+"Keyboard shortcuts"  Tắt thì trả lại phím cho ứng dụng khác, chỉ dùng chuột.
+"Start with Windows"  Tự chạy khi đăng nhập, nằm sẵn ở khay.
+"Keep in tray"        Tắt thì đóng cửa sổ cài đặt là thoát ứng dụng.
+
+NHIỀU MÀN HÌNH
+Vẽ vùng trên màn hình nào thì cửa sổ sẽ sang màn hình đó, dù đang ở đâu.
+
+CẦN BIẾT
+- Phím đã đặt cho UniZone thì ứng dụng khác không nhận được nữa. Trùng phím thì đổi trong cài đặt.
+- Cửa sổ chạy với quyền quản trị chỉ xếp được khi UniZone cũng chạy với quyền đó.
+- Nhấp phải biểu tượng ở khay, chọn "Exit" để thoát hẳn. Lần đăng nhập sau UniZone
+  không tự chạy, tới khi bạn mở lại.
+- Cài đặt nằm ở %APPDATA%\UniZone\config.json.
+- Gỡ: tắt "Start with Windows", thoát UniZone rồi xoá thư mục ứng dụng và thư mục
+  %APPDATA%\UniZone.
