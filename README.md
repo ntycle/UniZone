@@ -121,7 +121,9 @@ Phím đã đặt cho UniZone thì ứng dụng khác không nhận được. Đ
 
 **0.1.1** (01/01/2027)
 
-- Bản Windows nhẹ hơn 26%: từ 200 KB còn 147 KB
+- Windows: bảng chọn hiện cả ở thanh Remote Desktop toàn màn hình, khi đưa chuột vào nút vuông ở giữa
+- Windows: thanh tiêu đề hiện số phiên bản
+- Bản Windows nhẹ hơn 26%: từ 200 KB còn 148 KB
 - Windows: khung xem trước khi kéo vùng vẽ nhanh hơn khoảng 2 lần
 - Bản macOS nhẹ hơn một chút
 

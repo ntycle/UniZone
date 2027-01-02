@@ -16,6 +16,7 @@ CHỌN BẰNG CHUỘT
 Đưa chuột vào nút phóng to của cửa sổ, một bảng nhỏ hiện ra ngay. Rê vào một ô để
 xem trước vị trí trên màn hình, bấm để xếp. Đưa chuột ra ngoài thì bảng tự đóng.
 Bấm nút phóng to vẫn phóng to như thường.
+Remote Desktop toàn màn hình: đưa chuột vào nút vuông ở giữa, trên thanh phía trên.
 
 TỰ CHIA VÙNG
 1. Mở cài đặt: nhấp biểu tượng ở khay, hoặc mở lại UniZone.exe.
