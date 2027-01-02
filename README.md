@@ -27,7 +27,6 @@ UniZone viết hoàn toàn bằng **Rust**, chạy thẳng trên máy, không k�
 |---|---|
 | **Siêu nhẹ** | Bản Windows là một file **0,15 MB**, tải về chỉ khoảng 0,1 MB |
 | **Siêu nhanh** | Nhấn phím tắt, cửa sổ vào chỗ sau khoảng **0,01 giây** |
-| **Ít tốn máy** | Chạy ngầm chỉ giữ riêng khoảng **1,4 MB** RAM, gần như không dùng CPU khi bạn không chạm chuột |
 
 <sub>Đo trên một máy Windows 10.</sub>
 
